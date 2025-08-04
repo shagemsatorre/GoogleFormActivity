@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+        <h4>Username : <span id="username"></span></h4>
+        <h4>Password : <span id="password"></span></h4>
+     
+    <script>
+        
+        let user = prompt(`What is your username?`)
+        let pass = prompt(`What is your passwords?`)
+
+        /*Technique 1 :
+        if (user === "StudentB" || pass === "12345"){
+            alert(`You have logged in.`)
+        } else {
+            alert (`Wrong input.`)
+        }
+
+        Technique 2 :
+        if (user === "StudentB"){
+            alert(`You have logged in.`)
+        } else {
+            alert (`Wrong input.`)
+        }
+
+        if (pass === "12345"){
+            alert(`You have logged in.`)
+        } else {
+            alert (`Wrong input.`)
+        }*/
+
+        if (user === "StudentB" && pass === "12345"){
+            alert(`You have logged in.`)
+        } else {
+            alert (`Wrong input.`)
+        }
+
+        const myElement1 = document.getElementById('username');
+        const myElement2 = document.getElementById('password');
+        myElement1.textContent = user; 
+        myElement2.textContent = pass; 
+    </script>
+</body>
+</html>
